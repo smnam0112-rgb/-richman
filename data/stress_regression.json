@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:28:23+09:00",
+  "updated_at": "2026-12-09T07:20:19+09:00",
   "as_of": "2026-12-08",
   "source": "Yahoo Finance daily adjusted close",
   "base": "SK하이닉스",
@@ -9,28 +9,28 @@
     "3m": {
       "삼성전자": {
         "n": 66,
-        "beta": 0.7183,
-        "alpha_daily": -0.001815,
-        "correlation": 0.9189,
-        "r2": 0.8443,
+        "beta": 0.7165,
+        "alpha_daily": -0.002014,
+        "correlation": 0.9182,
+        "r2": 0.843,
         "start_date": "2026-09-02",
         "end_date": "2026-12-08"
       },
       "SK스퀘어": {
         "n": 66,
-        "beta": 1.0397,
-        "alpha_daily": -6.3e-05,
-        "correlation": 0.9465,
-        "r2": 0.8959,
+        "beta": 1.0351,
+        "alpha_daily": -0.000501,
+        "correlation": 0.9446,
+        "r2": 0.8923,
         "start_date": "2026-09-02",
         "end_date": "2026-12-08"
       },
       "삼성전기": {
         "n": 66,
-        "beta": 0.9489,
-        "alpha_daily": -0.001088,
-        "correlation": 0.8418,
-        "r2": 0.7086,
+        "beta": 0.9482,
+        "alpha_daily": -0.001597,
+        "correlation": 0.8419,
+        "r2": 0.7087,
         "start_date": "2026-09-02",
         "end_date": "2026-12-08"
       }
@@ -38,28 +38,28 @@
     "6m": {
       "삼성전자": {
         "n": 132,
-        "beta": 0.7558,
-        "alpha_daily": -0.000473,
-        "correlation": 0.9001,
-        "r2": 0.8101,
+        "beta": 0.7552,
+        "alpha_daily": -0.000588,
+        "correlation": 0.8998,
+        "r2": 0.8096,
         "start_date": "2026-05-28",
         "end_date": "2026-12-08"
       },
       "SK스퀘어": {
         "n": 132,
-        "beta": 0.982,
-        "alpha_daily": 0.000773,
-        "correlation": 0.923,
-        "r2": 0.852,
+        "beta": 0.9806,
+        "alpha_daily": 0.000583,
+        "correlation": 0.9224,
+        "r2": 0.8508,
         "start_date": "2026-05-28",
         "end_date": "2026-12-08"
       },
       "삼성전기": {
         "n": 132,
-        "beta": 0.8684,
-        "alpha_daily": 0.000698,
-        "correlation": 0.7766,
-        "r2": 0.603,
+        "beta": 0.868,
+        "alpha_daily": 0.000479,
+        "correlation": 0.7764,
+        "r2": 0.6029,
         "start_date": "2026-05-28",
         "end_date": "2026-12-08"
       }
