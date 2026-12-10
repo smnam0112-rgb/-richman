@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10T20:07:03+09:00",
+  "updated_at": "2026-12-10T23:52:57+09:00",
   "market_status": "CLOSE",
   "active_venue": "NXT",
   "active_session": "NXT_FINAL",
   "source": "Naver Finance KRX + Naver Finance NXT",
   "krx_status": "CLOSE",
   "nxt_status": "CLOSE",
-  "krx_updated_at": "2026-12-10T20:07:03+09:00",
-  "nxt_updated_at": "2026-12-10T20:07:03+09:00",
-  "krx_traded_at": "2026-12-10T20:06:25+09:00",
+  "krx_updated_at": "2026-12-10T23:52:57+09:00",
+  "nxt_updated_at": "2026-12-10T23:52:57+09:00",
+  "krx_traded_at": "2026-12-10T20:20:24+09:00",
   "nxt_traded_at": "2026-12-10T20:00:00+09:00",
   "prices": {
     "000660.KS": 1252000,
