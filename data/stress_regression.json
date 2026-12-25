@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T02:41:13+09:00",
-  "as_of": "2026-12-23",
+  "updated_at": "2026-12-26T02:40:48+09:00",
+  "as_of": "2026-12-24",
   "source": "Yahoo Finance daily adjusted close",
   "base": "SK하이닉스",
   "method": "OLS on aligned daily close-to-close returns; y = alpha + beta * SK hynix return",
@@ -9,59 +9,59 @@
     "3m": {
       "삼성전자": {
         "n": 66,
-        "beta": 0.7249,
-        "alpha_daily": -0.000788,
-        "correlation": 0.9167,
-        "r2": 0.8404,
-        "start_date": "2026-09-17",
-        "end_date": "2026-12-23"
+        "beta": 0.7255,
+        "alpha_daily": -0.000579,
+        "correlation": 0.9157,
+        "r2": 0.8386,
+        "start_date": "2026-09-18",
+        "end_date": "2026-12-24"
       },
       "SK스퀘어": {
         "n": 66,
-        "beta": 1.0229,
-        "alpha_daily": 0.000293,
-        "correlation": 0.9464,
-        "r2": 0.8958,
-        "start_date": "2026-09-17",
-        "end_date": "2026-12-23"
+        "beta": 1.0237,
+        "alpha_daily": 0.000775,
+        "correlation": 0.9448,
+        "r2": 0.8926,
+        "start_date": "2026-09-18",
+        "end_date": "2026-12-24"
       },
       "삼성전기": {
         "n": 66,
-        "beta": 0.9831,
-        "alpha_daily": 0.000137,
-        "correlation": 0.8607,
-        "r2": 0.7408,
-        "start_date": "2026-09-17",
-        "end_date": "2026-12-23"
+        "beta": 0.9828,
+        "alpha_daily": 0.000744,
+        "correlation": 0.8621,
+        "r2": 0.7433,
+        "start_date": "2026-09-18",
+        "end_date": "2026-12-24"
       }
     },
     "6m": {
       "삼성전자": {
         "n": 132,
-        "beta": 0.7547,
-        "alpha_daily": -0.001075,
-        "correlation": 0.9179,
-        "r2": 0.8425,
-        "start_date": "2026-06-15",
-        "end_date": "2026-12-23"
+        "beta": 0.7551,
+        "alpha_daily": -0.000931,
+        "correlation": 0.917,
+        "r2": 0.8409,
+        "start_date": "2026-06-16",
+        "end_date": "2026-12-24"
       },
       "SK스퀘어": {
         "n": 132,
-        "beta": 0.9861,
-        "alpha_daily": -0.000449,
-        "correlation": 0.9317,
-        "r2": 0.8681,
-        "start_date": "2026-06-15",
-        "end_date": "2026-12-23"
+        "beta": 0.9891,
+        "alpha_daily": -5.6e-05,
+        "correlation": 0.9314,
+        "r2": 0.8675,
+        "start_date": "2026-06-16",
+        "end_date": "2026-12-24"
       },
       "삼성전기": {
         "n": 132,
-        "beta": 0.8711,
-        "alpha_daily": -0.000183,
-        "correlation": 0.8067,
-        "r2": 0.6507,
-        "start_date": "2026-06-15",
-        "end_date": "2026-12-23"
+        "beta": 0.8571,
+        "alpha_daily": -0.000975,
+        "correlation": 0.8092,
+        "r2": 0.6547,
+        "start_date": "2026-06-16",
+        "end_date": "2026-12-24"
       }
     }
   }
